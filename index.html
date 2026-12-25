@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Six Months, A Thousand Memories ♡</title>
+<style>
+:root{--ink:#4d3042;--rose:#d8799c;--pink:#f7dce8;--cream:#fff8f5;--gold:#d5ad73}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 15% 10%,#fff 0,transparent 30%),linear-gradient(145deg,#fff8f5,#f9e5ed 55%,#eee5f7);color:var(--ink);font-family:Georgia,"Times New Roman",serif;min-height:100vh;overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:30px 18px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#d9abc1;opacity:.55;font-size:24px;animation:twinkle 3s infinite alternate}
+.hero:before{top:14%;left:14%}.hero:after{right:13%;bottom:19%;animation-delay:1s}
+@keyframes twinkle{to{opacity:.15;transform:scale(.65) rotate(35deg)}}
+.eyebrow{font:600 11px/1.4 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#a66c89}
+h1{font-size:clamp(42px,9vw,76px);font-weight:normal;line-height:1.02;margin:15px 0 12px}
+.subtitle{font-size:18px;color:#876579;line-height:1.6}
+.envelope-wrap{margin:35px auto 18px;display:grid;place-items:center}
+.envelope{width:190px;height:132px;border:0;background:transparent;position:relative;filter:drop-shadow(0 12px 14px #b87c9b44);transition:transform .3s}
+.envelope:hover{transform:translateY(-7px) rotate(-2deg)}
+.env-body{position:absolute;inset:18px 0 0;background:#e9a9c4;border-radius:7px;overflow:hidden}
+.env-body:before,.env-body:after{content:"";position:absolute;bottom:-1px;width:0;height:0;border-style:solid}
+.env-body:before{left:0;border-width:0 95px 76px 0;border-color:transparent #f4c9d9 transparent transparent}
+.env-body:after{right:0;border-width:76px 95px 0 0;border-color:#f8dce7 transparent transparent transparent}
+.flap{position:absolute;top:18px;left:0;width:0;height:0;border-left:95px solid transparent;border-right:95px solid transparent;border-top:73px solid #d989ad;transform-origin:top;transition:transform .65s;z-index:3}
+.seal{position:absolute;z-index:4;top:66px;left:75px;width:40px;height:40px;border-radius:50%;background:#fff2f5;color:#c56f96;display:grid;place-items:center;font-size:21px;box-shadow:0 2px 7px #9c587344}
+.envelope.open .flap{transform:rotateX(180deg);z-index:0}
+.envelope.open .seal{opacity:0;transition:.2s}
+.hint{font:12px Arial,sans-serif;letter-spacing:.08em;color:#9b7488}
+main{max-width:850px;margin:auto;padding:10px 20px 90px}
+section{margin:28px 0;padding:30px 24px;background:#ffffffa8;border:1px solid #fff;border-radius:22px;box-shadow:0 12px 35px #9b648015;backdrop-filter:blur(8px)}
+section h2{text-align:center;font-size:30px;font-weight:normal;margin:0 0 10px}
+.center{text-align:center}
+.muted{color:#8f7182;line-height:1.7}
+.counter{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px 0}
+.unit{background:#fff7fa;border:1px solid #f1d5e1;border-radius:15px;padding:15px 18px;min-width:82px;text-align:center}
+.unit strong{display:block;font-size:30px;font-weight:normal;color:#b45e86}
+.unit span{font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#9b7b8d}
+
+.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:25px}
+.photo-card{margin:0;background:#fffafc;border:1px solid #f0d6e1;border-radius:17px;overflow:hidden;box-shadow:0 8px 22px #9b648012}
+.photo-card img{width:100%;height:230px;object-fit:cover;display:block;background:#f5e4eb}
+.photo-placeholder{height:230px;display:none;place-items:center;align-content:center;gap:9px;text-align:center;padding:15px;background:linear-gradient(145deg,#f9e6ee,#f5edf8);color:#a86e8b}
+.photo-placeholder span{font-size:34px}
+.photo-placeholder b{font-size:16px;font-weight:normal}
+.photo-placeholder small{font:11px Arial,sans-serif;color:#a18192}
+.photo-card figcaption{padding:14px 15px 16px;display:grid;gap:5px}
+.photo-card figcaption strong{font-size:17px;font-weight:normal}
+.photo-card figcaption span{font:12px/1.5 Arial,sans-serif;color:#92788a}
+.photo-note{text-align:center;color:#a18192;font:11px/1.6 Arial,sans-serif;margin:20px 0 0}
+
+.timeline{position:relative;margin:28px auto 5px;max-width:570px}
+.timeline:before{content:"";position:absolute;left:12px;top:8px;bottom:8px;width:1px;background:#d9a9bf}
+.moment{position:relative;padding:0 0 24px 42px}
+.moment:before{content:"♡";position:absolute;left:2px;top:0;color:#c66f96;background:#fff8fa;border-radius:50%;width:22px;height:22px;text-align:center}
+.moment h3{margin:0 0 5px;font-size:19px;font-weight:normal}
+.moment p{margin:0;color:#8d7181;line-height:1.6;font:14px/1.65 Arial,sans-serif}
+.memory-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.memory{border:1px solid #f0d6e1;background:#fff8fa;border-radius:16px;padding:20px 14px;text-align:center;min-height:125px;display:grid;place-items:center;transition:.25s}
+.memory:hover{transform:translateY(-4px);background:#fff}
+.memory .emoji{font-size:27px}.memory strong{font-size:17px;font-weight:normal}.memory small{font:12px Arial,sans-serif;color:#9b7b8d}
+.letter{display:none;max-width:620px;margin:22px auto 0;padding:25px;background:#fffaf8;border:1px solid #f0d7df;border-radius:14px;line-height:1.9;font-size:17px;white-space:pre-line}
+.letter.show{display:block;animation:rise .6s ease}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.btn{border:0;border-radius:999px;padding:13px 22px;background:#bd7092;color:white;box-shadow:0 7px 18px #b76b8c33;transition:.2s}
+.btn:hover{background:#a95d80;transform:translateY(-2px)}
+.btn.secondary{background:#fff;color:#a85e81;border:1px solid #eac9d8;box-shadow:none}
+footer{text-align:center;padding:25px;color:#9b7b8d;font:12px Arial,sans-serif;letter-spacing:.06em}
+.heart{position:fixed;bottom:-30px;pointer-events:none;z-index:5;animation:floatUp 4s linear forwards;color:#d8799c}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.hidden{display:none!important}
+@media(max-width:520px){section{padding:25px 17px}.memory-grid{grid-template-columns:1fr}.photo-grid{grid-template-columns:1fr}.photo-card img,.photo-placeholder{height:250px}.unit{min-width:70px;padding:12px}.unit strong{font-size:25px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <div class="eyebrow">INII HADIAH AKU SEMENTARA PAS LDR</div>
+    <h1>Six Months,<br><i>A Thousand Memories.</i></h1>
+    <p class="subtitle">buat kamu, yang udah akrab banget sama kata ngambek</p>
+    <div class="envelope-wrap">
+      <button class="envelope" id="envelope" aria-label="Buka amplop kejutan">
+        <span class="env-body"></span><span class="flap"></span><span class="seal">♡</span>
+      </button>
+    </div>
+    <div class="hint" id="hint">KLIK AMPLOPNYA BUAT BUKA SURAT KECIL INI</div>
+    <button class="btn hidden" id="startBtn" onclick="document.querySelector('#journey').scrollIntoView({behavior:'smooth'})">Mulai perjalanan kita ↓</button>
+  </div>
+</header>
+<main id="journey" class="hidden">
+  <section>
+    <div class="eyebrow center">a little reminder</div>
+    <h2>kerasa ga si?</h2>
+    <p class="center muted">tiba-tiba udah setengah tahun aja yaaa kita bareng😭</p>
+    <div class="counter">
+      <div class="unit"><strong>06</strong><span>Bulan</span></div>
+      <div class="unit"><strong>26</strong><span>Desember</span></div>
+      <div class="unit"><strong>∞</strong><span>Rasa sayang (nih, logo unlimited. soalnya kamu suka nanya "kamu sayang aku ga?")</span></div>
+    </div>
+    <p class="center muted">maaff yaaa kalo selama 6 bulan ini suka bikin kesel, soalnya aku suka banget sii liat kamu marah2. lucu soalnya</p>
+  </section>
+  <section id="our-journey">
+    <div class="eyebrow center">Our little timeline</div>
+    <h2>Our Journey in Photos</h2>
+    <p class="center muted">beberapa momen yang paling aku suka. pasti aku abadikan sebenernyaa</p>
+    <div class="photo-grid">
+      <figure class="photo-card">
+        <img src="photos/01-first-memory.jpg" alt="Foto pertama kita pas masih kelulusan, HAHAHA (kamu gasuka foto ini karena jelek katanya, padahal disini kamu cakep banget)." onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="photo-placeholder"><span>♡</span><b>Foto kenangan pertama</b><small>Ganti dengan foto kalian</small></div>
+        <figcaption><strong>where it began</strong><span>foto pertama kita pas masih kelulusan, HAHAHA. kaku banget yaa kalo diliat(kamu gasuka foto ini karena jelek katanya, padahal disini kamu cakep banget).</span></figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="photos/05-favorite-day.jpg" alt="hari favoritku" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="photo-placeholder"><span>☀</span><b>Foto hari favorit</b><small>Ganti dengan foto kalian</small></div>
+        <figcaption><strong>a day to remember</strong><span>salah satu hari dari semua hari bareng kamu yang pengen banget diulang. seneng bgt jujur disini first time photobox. mana sama cewe secantik kamu lagi</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section>
+    <div class="eyebrow center">Tiny things, big feelings</div>
+    <h2>hal-hal yang pengen aku bilang ke kamu</h2>
+    <p class="center muted">klik tiap kartunya aja yaaa</p>
+    <div class="memory-grid">
+      <button class="memory" onclick="reveal(this,'makasih yaa sayanggg udah support aku terusss. jujur, kalo pas kemaren ketolak KAI gaada kamu rasanya gedebag gedebug banget sih')"><span class="emoji">😏</span><small>ketuk untuk membuka</small></button>
+      <button class="memory" onclick="reveal(this,'cape sih disini, tapi rasanya bisa ngecharge lagi kalo liat kamu meskipun lewat vc huhu')"><span class="emoji">😁</span><small>ketuk untuk membuka</small></button>
+      <button class="memory" onclick="reveal(this,'bahkan 1001 kata kbbi pun gabisa mendeskripsikan kesempurnaan kamu (asikk)')"><span class="emoji">🫶</span><small>ketuk untuk membuka</small></button>
+      <button class="memory" onclick="reveal(this,'loveeee uuu sayanggkuuu cintakuuu cantikkuuu kasihhkuuu wanitakuuu istrikuuuu (aamiin)')"><span class="emoji">🤍</span><small>ketuk untuk membuka</small></button>
+    </div>
+  </section>
+  <section>
+    <div class="eyebrow center">One last thing</div>
+    <h2>A letter for you</h2>
+    <p class="center muted">ini hal yang paling pengen aku omongin sih</p>
+    <div class="center"><button class="btn" id="letterBtn" onclick="openLetter()">buka suratnyaaa</button></div>
+    <div class="letter" id="letter">haii sayanggg
+
+makasih yaa udah hadir, bertahan bareng, nungguin aku sukses, dan ikut ngisi hari-hariku
+
+aku tau sih sekarang berat rasanya karena ldr. mau ngelepas kangen tapi gabisa ketemu. mau ngopi bareng lagi tiap malming juga gabisa
+
+aku ga menjanjikan semuanya bakalan lancar dan mudah, pasti ada berantem segala macemnya kok. tapi yaa aku sadar emang salah aku juga. kan bidadari (kamu) mah gapernah salah. tapi aku banyak banget sih belajar buat jadi lebih baik juga setelah sama kamu
+
+bulan selanjutnya nanti kita isi semua memori lagi yaa sayanggg, pas aku udah pulanggg
+
+makasih udah jadi pacarku yang lucu, baik, cantik, soft spoken, perhatian, sempurna, dann banyaakkk dehhh
+
+semoga tahun depan bisa lebih baik lagii di hubungan kita inii
+
+jujur, part terbaik 2026 ketemu kamu sih (nomor duanya bisa beli game wukong, HAHAHAHA)
+
+LOVEEEE UUUUU, SAYANGGGGGGGG
+
+MAKASIH 2026 UDAH KETEMUIN CEWE SECANTIK INIIII
+
+oiya, coba tanya ke ibu kamu rahasianya apa sii bisa buat anak secantik kamu?
+
+</div>
+  </section>
+  <div class="center"><button class="btn secondary" onclick="celebrate()">satu kejutan lagiii</button></div>
+</main>
+<footer>diselesain sambil liatin foto kamu ini</footer>
+<script>
+const envelope=document.getElementById('envelope');
+envelope.addEventListener('click',()=>{
+  if(envelope.classList.contains('open'))return;
+  envelope.classList.add('open');
+  document.getElementById('hint').textContent='SURAT KECIL INI BUAT KAMU';
+  setTimeout(()=>{
+    document.getElementById('startBtn').classList.remove('hidden');
+    document.getElementById('journey').classList.remove('hidden');
+    document.getElementById('journey').scrollIntoView({behavior:'smooth'});
+    hearts(12);
+  },650);
+});
+function reveal(card,message){
+  const old=card.querySelector('small');
+  old.textContent=message;
+  old.style.fontSize='13px';old.style.lineHeight='1.5';old.style.color='#81576e';
+  card.querySelector('strong').textContent='♡';
+}
+function openLetter(){
+  document.getElementById('letter').classList.toggle('show');
+  document.getElementById('letterBtn').textContent=document.getElementById('letter').classList.contains('show')?'Tutup surat ♡':'Buka surat kecilku ♡';
+  if(document.getElementById('letter').classList.contains('show'))hearts(8);
+}
+function hearts(n=18){
+  const symbols=['♡','♥','✦'];
+  for(let i=0;i<n;i++){
+    const h=document.createElement('span');h.className='heart';h.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*18)+'px';h.style.animationDuration=(3+Math.random()*2)+'s';
+    document.body.appendChild(h);setTimeout(()=>h.remove(),5200);
+  }
+}
+function celebrate(){hearts(35);alert('selamat setengah tahun sayanggg🤍🤍🤍');}
+</script>
+</body>
+</html>
